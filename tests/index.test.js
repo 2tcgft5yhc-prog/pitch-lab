@@ -1,5 +1,5 @@
 // 基本測試：只用 Node.js 內建模組，不需安裝任何套件。
-// 執行：node --test tests/
+// 執行：node --test tests/*.test.js
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
